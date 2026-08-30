@@ -1,0 +1,30 @@
+.stress-gauge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.gauge-canvas {
+  width: 100%;
+  max-width: 240px;
+  height: 160px;
+  display: block;
+}
+
+.gauge-probs {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.gauge-prob {
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+@media (max-width: 480px) {
+  .gauge-canvas { height: 140px; max-width: 200px; }
+  .gauge-prob { font-size: 0.75rem; }
+}

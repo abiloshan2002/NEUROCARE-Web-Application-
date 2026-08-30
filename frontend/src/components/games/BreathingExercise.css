@@ -1,0 +1,187 @@
+.breathing-game {
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.breathing-header h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.breathing-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 0.35rem;
+  position: relative;
+}
+
+.breathing-top-row .btn-back {
+  position: absolute;
+  left: 0;
+}
+
+.btn-back {
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.35rem 0.85rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-back:hover {
+  background: var(--bg);
+  color: var(--text);
+  border-color: var(--primary-light);
+}
+
+.breathing-subtitle {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+
+.breathing-display {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.breathing-circle {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 3px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 1s ease;
+}
+
+.breathing-circle.inhale {
+  transform: scale(1.25);
+  border-color: var(--accent-sage);
+  background: rgba(138, 171, 138, 0.1);
+  box-shadow: 0 0 30px rgba(138, 171, 138, 0.3);
+}
+
+.breathing-circle.hold {
+  transform: scale(1.25);
+  border-color: var(--accent-sky);
+  background: rgba(138, 171, 181, 0.1);
+  box-shadow: 0 0 30px rgba(138, 171, 181, 0.3);
+}
+
+.breathing-circle.exhale {
+  transform: scale(0.85);
+  border-color: var(--secondary);
+  background: rgba(155, 142, 196, 0.1);
+  box-shadow: 0 0 30px rgba(155, 142, 196, 0.3);
+}
+
+.breathing-circle.finished {
+  transform: scale(1.1);
+  border-color: var(--success);
+  background: rgba(125, 160, 125, 0.15);
+  box-shadow: 0 0 30px rgba(125, 160, 125, 0.3);
+}
+
+.breathing-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.breathing-label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.breathing-timer {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--primary-dark);
+}
+
+.breathing-check {
+  font-size: 2.5rem;
+  color: var(--success);
+}
+
+.breathing-cycle {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.breathing-actions {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.breathing-pattern {
+  background: var(--bg);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--border);
+}
+
+.breathing-pattern h4 {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: var(--text-muted);
+}
+
+.pattern-steps {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.pattern-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.pattern-dot {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: white;
+}
+
+.pattern-dot.inhale { background: var(--accent-sage); }
+.pattern-dot.hold { background: var(--accent-sky); }
+.pattern-dot.exhale { background: var(--secondary); }
+
+.pattern-label {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 480px) {
+  .breathing-circle {
+    width: 150px;
+    height: 150px;
+  }
+  .pattern-steps { gap: 0.5rem; }
+  .pattern-dot { width: 34px; height: 34px; font-size: 0.7rem; }
+}

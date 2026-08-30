@@ -1,0 +1,112 @@
+.survey-form {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.survey-card {
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  padding: 2rem 2.25rem;
+  box-shadow: var(--shadow-md);
+  min-height: 350px;
+}
+
+.section-animate {
+  animation: slideIn 0.35s ease;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.survey-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.survey-nav-spacer {
+  flex: 1;
+}
+
+.survey-timer {
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 1.25rem;
+}
+
+.btn {
+  padding: 0.7rem 1.75rem;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  line-height: 1.4;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+}
+
+.btn-primary:disabled {
+  background: var(--primary-light);
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.btn-secondary:hover {
+  background: var(--border);
+}
+
+.btn-submit {
+  padding: 0.7rem 2.5rem;
+}
+
+.btn-loading {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (max-width: 768px) {
+  .survey-card { padding: 1.5rem; }
+  .btn { padding: 0.6rem 1.25rem; font-size: 0.85rem; }
+  .btn-submit { padding: 0.6rem 1.75rem; }
+}
+
+@media (max-width: 480px) {
+  .survey-form { max-width: 100%; }
+  .survey-card { padding: 1.25rem 1rem; border-radius: var(--radius-sm); }
+  .survey-nav { flex-wrap: wrap; }
+  .survey-nav .btn { flex: 1; min-width: 120px; text-align: center; }
+}

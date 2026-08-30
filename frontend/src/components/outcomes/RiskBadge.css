@@ -1,0 +1,56 @@
+.health-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  border-radius: var(--radius);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.health-badge.healthy {
+  background: linear-gradient(135deg, #d6e8d6 0%, #eaf3ea 100%);
+  border: 2px solid #7da07d;
+}
+
+.health-badge.at-risk {
+  background: linear-gradient(135deg, #f0e8d4 0%, #faf6ed 100%);
+  border: 2px solid #c4a86b;
+}
+
+.badge-icon {
+  font-size: 2.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.healthy .badge-icon { color: #7da07d; }
+.at-risk .badge-icon { color: #c4a86b; }
+
+.badge-label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.badge-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 0.25rem;
+}
+
+.healthy .badge-value { color: #4a6b4a; }
+.at-risk .badge-value { color: #7a6834; }
+
+.badge-probs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  margin-top: 0.5rem;
+}
+
+.badge-prob {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}

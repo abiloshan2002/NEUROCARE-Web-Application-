@@ -1,0 +1,323 @@
+.wellness-page {
+  animation: fadeIn 0.4s ease;
+}
+
+.wellness-hero {
+  text-align: center;
+  padding: 2rem 0 1.5rem;
+}
+
+.wellness-badge {
+  display: inline-block;
+  padding: 0.4rem 1.25rem;
+  background: linear-gradient(135deg, var(--accent-sage) 0%, var(--accent-sky) 100%);
+  color: white;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  letter-spacing: 0.02em;
+}
+
+.wellness-title {
+  font-size: 2.25rem;
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 0.75rem;
+  background: linear-gradient(135deg, var(--text) 0%, var(--primary-dark) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.wellness-desc {
+  font-size: 1rem;
+  color: var(--text-muted);
+  max-width: 580px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.section-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+
+.section-subtitle {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+
+.quick-tips {
+  margin: 2rem 0;
+}
+
+.tips-scroll {
+  display: flex;
+  gap: 0.75rem;
+  overflow-x: auto;
+  padding: 0.5rem 0 1rem;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+.tips-scroll::-webkit-scrollbar {
+  height: 4px;
+}
+
+.tips-scroll::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+.tip-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.1rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  white-space: nowrap;
+  font-size: 0.85rem;
+  color: var(--text);
+  box-shadow: var(--shadow);
+  transition: all 0.25s ease;
+  flex-shrink: 0;
+}
+
+.tip-pill:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary-light);
+}
+
+.tip-emoji {
+  font-size: 1.1rem;
+}
+
+.tip-text {
+  font-weight: 500;
+}
+
+.magazine-section {
+  margin: 2.5rem 0;
+}
+
+.magazine-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.25rem;
+}
+
+.magazine-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.magazine-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.magazine-card.expanded {
+  grid-column: 1 / -1;
+}
+
+.magazine-card.sage { border-top: 3px solid var(--accent-sage); }
+.magazine-card.plum { border-top: 3px solid var(--accent-plum); }
+.magazine-card.sky { border-top: 3px solid var(--accent-sky); }
+.magazine-card.rose { border-top: 3px solid var(--accent-rose); }
+.magazine-card.coral { border-top: 3px solid var(--accent-coral); }
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.card-tag {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.25rem 0.7rem;
+  border-radius: 12px;
+}
+
+.card-tag.sage { background: rgba(138, 171, 138, 0.12); color: #5a7a5a; }
+.card-tag.plum { background: rgba(163, 138, 170, 0.12); color: #7a6080; }
+.card-tag.sky { background: rgba(138, 171, 181, 0.12); color: #506a7a; }
+.card-tag.rose { background: rgba(196, 137, 138, 0.12); color: #8a5050; }
+.card-tag.coral { background: rgba(196, 149, 138, 0.12); color: #8a6050; }
+
+.card-icon {
+  font-size: 1.75rem;
+}
+
+.card-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.card-subtitle {
+  font-size: 0.85rem;
+  color: var(--primary);
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+}
+
+.card-body {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+  margin-bottom: 0.75rem;
+}
+
+.card-expand-btn {
+  align-self: flex-start;
+  background: none;
+  border: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--primary);
+  cursor: pointer;
+  padding: 0.3rem 0;
+  transition: color 0.2s;
+}
+
+.card-expand-btn:hover {
+  color: var(--primary-dark);
+}
+
+.card-tips {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+  animation: fadeIn 0.3s ease;
+}
+
+.card-tips h4 {
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.card-tips ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.card-tips li {
+  font-size: 0.85rem;
+  color: var(--text);
+  line-height: 1.5;
+  padding-left: 1.25rem;
+  position: relative;
+}
+
+.card-tips li::before {
+  content: '\2713';
+  position: absolute;
+  left: 0;
+  color: var(--success);
+  font-weight: 700;
+}
+
+.games-section {
+  margin: 2.5rem 0;
+}
+
+.game-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+.game-card {
+  background: var(--bg-card);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 2rem 1.5rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: inherit;
+}
+
+.game-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.breathing-card:hover { border-color: var(--accent-sage); }
+.memory-card-game:hover { border-color: var(--secondary); }
+
+.game-icon {
+  font-size: 2.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.game-card h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.game-card p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.game-cta {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.breathing-card:hover .game-cta { color: var(--accent-sage); }
+.memory-card-game:hover .game-cta { color: var(--secondary); }
+
+.game-panel {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-md);
+}
+
+.wellness-disclaimer {
+  margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+  .wellness-title { font-size: 1.75rem; }
+  .wellness-desc { font-size: 0.95rem; }
+  .magazine-grid { grid-template-columns: 1fr; }
+  .game-cards { grid-template-columns: 1fr; }
+  .section-title { font-size: 1.2rem; }
+}
+
+@media (max-width: 480px) {
+  .wellness-badge { font-size: 0.75rem; padding: 0.3rem 1rem; }
+  .wellness-title { font-size: 1.5rem; }
+  .magazine-card { padding: 1.25rem; }
+  .game-card { padding: 1.5rem 1rem; }
+}

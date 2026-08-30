@@ -1,0 +1,97 @@
+.section-complete {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1rem;
+  animation: fadeInUp 0.4s ease;
+  position: relative;
+}
+
+.celebration-card {
+  text-align: center;
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  padding: 2.5rem 3rem;
+  box-shadow: var(--shadow-lg);
+  position: relative;
+  z-index: 1;
+}
+
+.celebration-icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 0.75rem;
+  animation: bounceIn 0.5s ease 0.2s both;
+}
+
+.celebration-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 0.5rem;
+}
+
+.celebration-message {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+
+.celebration-btn {
+  font-size: 0.95rem;
+  padding: 0.75rem 2rem;
+}
+
+.celebration-dots {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.dot {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  opacity: 0;
+  animation: floatUp 1.2s ease forwards;
+}
+
+.dot-1 { background: var(--primary); left: 15%; animation-delay: 0s; }
+.dot-2 { background: var(--secondary); left: 35%; animation-delay: 0.1s; }
+.dot-3 { background: var(--success); left: 55%; animation-delay: 0.2s; }
+.dot-4 { background: var(--warning); left: 75%; animation-delay: 0.15s; }
+.dot-5 { background: var(--primary-light); left: 25%; animation-delay: 0.25s; }
+.dot-6 { background: var(--danger); left: 65%; animation-delay: 0.05s; }
+
+@keyframes floatUp {
+  0% { opacity: 1; transform: translateY(0) scale(1); }
+  100% { opacity: 0; transform: translateY(-180px) scale(0.3); }
+}
+
+@keyframes bounceIn {
+  0% { opacity: 0; transform: scale(0.3); }
+  50% { transform: scale(1.1); }
+  70% { transform: scale(0.9); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+  .section-complete { padding: 2rem 1rem; }
+  .celebration-card { padding: 2rem 1.5rem; }
+  .celebration-icon { font-size: 2.5rem; }
+  .celebration-title { font-size: 1.25rem; }
+}
+
+@media (max-width: 480px) {
+  .celebration-card { padding: 1.5rem 1rem; }
+  .celebration-title { font-size: 1.1rem; }
+  .celebration-btn { font-size: 0.85rem; padding: 0.6rem 1.5rem; }
+}

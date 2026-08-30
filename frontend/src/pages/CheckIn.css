@@ -1,0 +1,43 @@
+.checkin-page {
+  max-width: 700px;
+  margin: 0 auto;
+  animation: fadeIn 0.4s ease;
+}
+
+.checkin-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+  background: linear-gradient(135deg, var(--text) 0%, var(--primary-dark) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.checkin-subtitle {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+  line-height: 1.5;
+}
+
+.results-phase {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.results-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  padding-top: 1rem;
+}
+
+@media (max-width: 768px) {
+  .checkin-title { font-size: 1.35rem; }
+  .checkin-subtitle { font-size: 0.85rem; margin-bottom: 1.5rem; }
+  .results-phase { gap: 1rem; }
+  .results-actions { flex-direction: column; align-items: center; }
+  .results-actions .btn { width: 100%; max-width: 240px; text-align: center; }
+}

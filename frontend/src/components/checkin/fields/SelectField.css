@@ -1,0 +1,45 @@
+.field-group {
+  margin-bottom: 0;
+}
+
+.field-label {
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 0.6rem;
+  line-height: 1.4;
+}
+
+.field-select {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border: 2px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-card);
+  font-size: 0.92rem;
+  color: var(--text);
+  transition: border-color 0.2s;
+  appearance: auto;
+}
+
+.field-select:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.field-select.has-error {
+  border-color: var(--danger);
+}
+
+.field-error {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--danger);
+  margin-top: 0.4rem;
+}
+
+@media (max-width: 768px) {
+  .field-label { font-size: 0.88rem; margin-bottom: 0.45rem; }
+  .field-select { padding: 0.6rem 0.85rem; font-size: 0.88rem; }
+}

@@ -1,0 +1,21 @@
+# ---------------------------------------------------------------------------
+# NeuroCare - full project dependencies
+# ---------------------------------------------------------------------------
+# This file covers BOTH the machine-learning development stage (notebook)
+# and the Flask backend runtime. Install with:
+#     pip install -r requirements.txt
+
+# --- Web framework / backend ---
+flask
+flask-cors
+python-dotenv
+requests
+
+# --- Data science / machine learning ---
+pandas
+numpy
+scikit-learn>=1.7,<1.8
+xgboost
+matplotlib
+seaborn
+imbalanced-learn

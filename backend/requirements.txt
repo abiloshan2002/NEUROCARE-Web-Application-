@@ -1,0 +1,15 @@
+# ---------------------------------------------------------------------------
+# NeuroCare - backend runtime dependencies
+# ---------------------------------------------------------------------------
+# For the full ML-development stack (notebook) also install the root
+# requirements.txt in the project folder.
+#
+# Backend runtime:
+flask
+flask-cors
+pandas
+numpy
+scikit-learn>=1.7,<1.8
+imbalanced-learn
+python-dotenv
+requests
